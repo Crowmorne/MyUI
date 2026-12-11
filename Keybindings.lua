@@ -55,6 +55,7 @@ function ns.ApplyKeybindings()
     SetBinding("F3", "RAIDTARGET5")
 
     SetBinding("F12", "SCREENSHOT")
+    SetBinding("B", "OPENALLBAGS") -- includes the reagent bag
 
     -- Defaults that are switched off
     SetBinding("-")
