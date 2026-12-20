@@ -54,6 +54,12 @@ ns.config = {
             point = { "TOP", "SwingTimerOffHandFrame", "BOTTOM", 0, -4 },
         },
 
+        -- Popups like "You received" and achievements, stacking upwards from here.
+        -- While loot rolls are open, Blizzard stacks them on top of the rolls instead.
+        AlertFrame = {
+            point = { "BOTTOM", "UIParent", "CENTER", 0, 150 },
+        },
+
         -- Loot rolls in the middle of the screen, stacking upwards
         GroupLootContainer = {
             point = { "BOTTOM", "UIParent", "CENTER", 0, -140 },
